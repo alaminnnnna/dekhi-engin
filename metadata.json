@@ -1,0 +1,6 @@
+{
+  "name": "dekhi Discovery Engine",
+  "description": "Three-Engine News Discovery, Shared Ingestion, and Context-Aware Recursive Discovery Subsystem for dekhi Story Intelligence Engine v2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
